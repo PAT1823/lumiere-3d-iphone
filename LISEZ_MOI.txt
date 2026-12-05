@@ -1,0 +1,8 @@
+LUMIERE 3D IPHONE V1 — prototype Web Bluetooth
+Le code INO et le projet Android d'origine restent inchanges.
+1. Extraire le ZIP sur le PC. Publier index.html et icone.png sur un hebergement statique HTTPS (par exemple GitHub Pages pour essais non commerciaux).
+2. Sur Android, ouvrir l'adresse HTTPS dans Chrome, fermer l'application Android native ou la deconnecter, allumer la lampe et rechercher une lampe Bluetooth.
+3. Verifier les 15 modes, ON/OFF, luminosite 5-100 %, bouton physique et reconnexion manuelle. L'application attend les notifications S:mode,luminosite,allume de la lampe.
+4. Sur iPhone installer Bluefy depuis l'App Store, copier l'adresse HTTPS dans Bluefy puis tester les memes fonctions. Safari seul ne suffit pas.
+5. Apres validation, creer un QR code de l'adresse HTTPS publique. Le raccourci iOS ouvrant Bluefy reste a tester; ne pas ajouter un simple raccourci Safari pour le pilotage BLE.
+Aucun QR code definitif ni raccourci iOS fourni avant publication et essais. Pas de test materiel effectue. L'interface reproduit les commandes et les groupes Android, sans palette RGB libre (absente du firmware).
